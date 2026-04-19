@@ -1,0 +1,33 @@
+{
+  "name": "video-gen-renderer",
+  "version": "2.0.0",
+  "description": "Remotion renderer server for VideoGen",
+  "scripts": {
+    "dev": "tsx src/server/index.ts",
+    "build": "tsc",
+    "start": "node dist/server/index.js",
+    "studio": "npx remotion studio src/Root.tsx"
+  },
+  "dependencies": {
+    "@remotion/bundler": "*",
+    "@remotion/renderer": "*",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "remotion": "*",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.0",
+    "@types/express": "^4.17.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@types/uuid": "^9.0.0",
+    "ts-node": "^10.9.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
